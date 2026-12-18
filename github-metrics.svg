@@ -214,17 +214,17 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 13mb of code in 8396 edited files across 1216 commits</small>
+                <small>estimation from 15.5mb of code in 10216 edited files across 1509 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="460" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="258.4828582119343" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="258.4828582119343" y="0" width="95.69854883947806" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="354.18140705141235" y="0" width="59.66392339690174" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="413.84533044831403" y="0" width="35.47511097631011" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="449.32044142462416" y="0" width="10.679558575375818" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="216.08085054912945" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="216.08085054912945" y="0" width="95.89120764259526" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="311.9720581917247" y="0" width="63.56698087400305" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="375.53903906572776" y="0" width="54.88897540200056" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="430.42801446772836" y="0" width="29.57198553227168" height="8" fill="#b07219"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -236,20 +236,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>59.2k lines</div>
-                                <div>56.19%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                TypeScript
-                            </div>
-                            <small>
-                                <div>13.2k lines</div>
-                                <div>12.97%</div>
+                                <div>59.5k lines</div>
+                                <div>46.97%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -260,8 +248,20 @@
                                 C#
                             </div>
                             <small>
-                                <div>3.66k lines</div>
-                                <div>2.32%</div>
+                                <div>22.8k lines</div>
+                                <div>13.82%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                Java
+                            </div>
+                            <small>
+                                <div>9.60k lines</div>
+                                <div>6.43%</div>
                             </small>
                         </div>
                     </section>
@@ -274,20 +274,20 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>20k lines</div>
-                                <div>20.8%</div>
+                                <div>24.8k lines</div>
+                                <div>20.85%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#3178c6" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                Java
+                                TypeScript
                             </div>
                             <small>
-                                <div>9.58k lines</div>
-                                <div>7.71%</div>
+                                <div>14.8k lines</div>
+                                <div>11.93%</div>
                             </small>
                         </div>
                     </section>
@@ -2308,7 +2308,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 18 Dec 2026, 22:04:55 (timezone Europe/Kyiv) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 18 Dec 2026, 23:04:20 (timezone Europe/Kyiv) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
